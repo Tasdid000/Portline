@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+.sites-runtime/
+.env*
+next-env.d.ts
+.DS_Store
+
+motion-source/frames/
+motion-source/*.blend[0-9]*
